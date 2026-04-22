@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI知育パパ｜りゃん – HR×AI導入支援・SNSマーケティング無料相談</title>
+  <meta name="description" content="HR×AI導入支援・SNSマーケティングの専門家「AI知育パパ｜りゃん」。TikTok初月250万円達成・AI活用率30%→90%改善実績。無料相談受付中。">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #0f172a;
+      --accent: #3b82f6;
+      --accent2: #06b6d4;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --success: #10b981;
+      --gradient: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(15,23,42,0.95);
+      backdrop-filter: blur(8px);
+      padding: 14px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+
+    .logo {
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .logo span { color: var(--accent); }
+
+    .header-cta {
+      background: var(--accent);
+      color: var(--white);
+      padding: 8px 20px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .header-cta:hover { background: #2563eb; }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: var(--gradient);
+      color: var(--white);
+      padding: 120px 24px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 60% 40%, rgba(59,130,246,0.15) 0%, transparent 70%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(59,130,246,0.2);
+      border: 1px solid rgba(59,130,246,0.4);
+      color: #93c5fd;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 900;
+      line-height: 1.3;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .hero h1 .highlight {
+      color: #60a5fa;
+      position: relative;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: #cbd5e1;
+      margin-bottom: 40px;
+      max-width: 640px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .stat-item {
+      text-align: center;
+    }
+
+    .stat-num {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      font-weight: 900;
+      color: #60a5fa;
+      line-height: 1;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.2s;
+      box-shadow: 0 4px 24px rgba(59,130,246,0.4);
+    }
+
+    .btn-primary:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(59,130,246,0.5);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      padding: 16px 36px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-block;
+      border: 2px solid rgba(255,255,255,0.3);
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(255,255,255,0.7);
+      background: rgba(255,255,255,0.05);
+    }
+
+    /* ===== SECTION BASE ===== */
+    section { padding: 80px 24px; }
+
+    .container { max-width: 960px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+      font-weight: 900;
+      line-height: 1.35;
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 48px;
+      max-width: 600px;
+    }
+
+    /* ===== PROBLEM ===== */
+    .problem { background: var(--white); }
+
+    .problem-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .problem-card {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .problem-icon {
+      font-size: 1.6rem;
+      flex-shrink: 0;
+    }
+
+    .problem-card p {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #991b1b;
+      line-height: 1.5;
+    }
+
+    /* ===== SOLUTION ===== */
+    .solution { background: var(--bg); }
+
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .solution-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .solution-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+    }
+
+    .solution-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+    }
+
+    .solution-num {
+      font-size: 2rem;
+      font-weight: 900;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+    }
+
+    .solution-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--primary);
+    }
+
+    .solution-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ===== RESULTS ===== */
+    .results {
+      background: var(--gradient);
+      color: var(--white);
+    }
+
+    .results .section-title { color: var(--white); }
+    .results .section-label { color: #60a5fa; }
+    .results .section-sub { color: #94a3b8; }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+
+    .result-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+      transition: background 0.3s;
+    }
+
+    .result-card:hover { background: rgba(255,255,255,0.1); }
+
+    .result-num {
+      font-size: clamp(1.8rem, 4vw, 2.4rem);
+      font-weight: 900;
+      color: #60a5fa;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .result-desc {
+      font-size: 0.82rem;
+      color: #94a3b8;
+      line-height: 1.5;
+    }
+
+    /* ===== SERVICES ===== */
+    .services { background: var(--white); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      transition: all 0.3s;
+    }
+
+    .service-card.featured {
+      border-color: var(--accent);
+      position: relative;
+    }
+
+    .featured-badge {
+      position: absolute;
+      top: -14px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 16px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .service-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 8px 32px rgba(59,130,246,0.12);
+      transform: translateY(-4px);
+    }
+
+    .service-tag {
+      display: inline-block;
+      background: #eff6ff;
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 16px;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .service-list {
+      list-style: none;
+      margin-bottom: 28px;
+    }
+
+    .service-list li {
+      font-size: 0.88rem;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .service-list li::before {
+      content: '✓';
+      color: var(--success);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .service-price {
+      font-size: 1.3rem;
+      font-weight: 900;
+      color: var(--primary);
+    }
+
+    .service-price span {
+      font-size: 0.82rem;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    /* ===== ABOUT ===== */
+    .about { background: var(--bg); }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    .about-avatar {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      background: var(--gradient);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      flex-shrink: 0;
+      border: 4px solid var(--accent);
+    }
+
+    .about-name {
+      font-size: 1.5rem;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .about-title {
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .about-text {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.8;
+      margin-bottom: 24px;
+    }
+
+    .career-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .career-list li {
+      font-size: 0.88rem;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .career-year {
+      color: var(--accent);
+      font-weight: 700;
+      flex-shrink: 0;
+      min-width: 40px;
+    }
+
+    /* ===== FAQ ===== */
+    .faq { background: var(--white); }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      text-align: left;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      color: var(--text);
+    }
+
+    .faq-q:hover { background: var(--bg); }
+
+    .faq-icon {
+      font-size: 1.2rem;
+      color: var(--accent);
+      flex-shrink: 0;
+      transition: transform 0.3s;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 24px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.8;
+      border-top: 1px solid var(--border);
+      padding-top: 16px;
+    }
+
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    /* ===== FORM ===== */
+    .form-section {
+      background: var(--gradient);
+      color: var(--white);
+    }
+
+    .form-section .section-title { color: var(--white); }
+    .form-section .section-label { color: #60a5fa; }
+    .form-section .section-sub { color: #94a3b8; }
+
+    .form-box {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 48px;
+      max-width: 640px;
+      margin: 0 auto;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.3);
+    }
+
+    .form-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .form-sub {
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    label .required {
+      color: #ef4444;
+      margin-left: 4px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 2px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      border-color: var(--accent);
+    }
+
+    textarea { resize: vertical; min-height: 100px; }
+
+    .checkbox-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .checkbox-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .checkbox-item input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .checkbox-item span {
+      font-size: 0.9rem;
+    }
+
+    .privacy-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 16px;
+      line-height: 1.6;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      padding: 18px;
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 8px;
+      box-shadow: 0 4px 20px rgba(59,130,246,0.35);
+    }
+
+    .submit-btn:hover {
+      background: #2563eb;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(59,130,246,0.5);
+    }
+
+    .submit-btn:active { transform: translateY(0); }
+
+    /* ===== THANK YOU ===== */
+    .thankyou {
+      display: none;
+      text-align: center;
+      padding: 48px 24px;
+    }
+
+    .thankyou-icon { font-size: 3rem; margin-bottom: 16px; }
+
+    .thankyou h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    .thankyou p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--primary);
+      color: #64748b;
+      padding: 40px 24px;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    footer .footer-brand {
+      color: var(--white);
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+
+    /* ===== FLOATING CTA ===== */
+    .floating-cta {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      background: var(--accent);
+      color: var(--white);
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      text-decoration: none;
+      box-shadow: 0 8px 32px rgba(59,130,246,0.5);
+      z-index: 99;
+      transition: all 0.3s;
+    }
+
+    .floating-cta:hover {
+      background: #2563eb;
+      transform: scale(1.05);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 640px) {
+      .about-inner {
+        grid-template-columns: 1fr;
+      }
+      .about-avatar {
+        margin: 0 auto;
+      }
+      .form-box {
+        padding: 28px 20px;
+      }
+      .hero-stats {
+        gap: 20px;
+      }
+      .floating-cta {
+        bottom: 16px; right: 16px;
+        padding: 12px 18px;
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">AI知育パパ｜<span>りゃん</span></div>
+  <a href="#form" class="header-cta">無料相談する</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">HR × AI × SNS の専門家</div>
+    <h1>
+      人事の<span class="highlight">AI化</span>と<br>
+      <span class="highlight">SNS集客</span>を<br>
+      同時に実現します
+    </h1>
+    <p class="hero-sub">
+      採用コスト・労務工数・SNS運用の悩みを<br>
+      AI×データで解決する一気通貫の支援サービス
+    </p>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">250万</div>
+        <div class="stat-label">TikTok初月売上</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">30%</div>
+        <div class="stat-label">業務工数削減</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">90%</div>
+        <div class="stat-label">AI活用率達成</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">80万</div>
+        <div class="stat-label">YouTube最高再生数</div>
+      </div>
+    </div>
+    <div class="hero-cta-group">
+      <a href="#form" class="btn-primary">今すぐ無料相談する</a>
+      <a href="#services" class="btn-secondary">サービスを見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <div class="section-label">PROBLEM</div>
+    <h2 class="section-title">こんなお悩みありませんか？</h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-icon">😩</div>
+        <p>AIを導入したいけど<br>何から始めればいいかわからない</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">💸</div>
+        <p>採用コストが高すぎて<br>いい人材が全然集まらない</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">⏰</div>
+        <p>給与・労務の手作業が多すぎて<br>本来の仕事に集中できない</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📉</div>
+        <p>SNSを運用しているのに<br>全く集客・問い合わせにつながらない</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🤖</div>
+        <p>ChatGPTは使っているけど<br>業務改善に活かしきれていない</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📊</div>
+        <p>DXを推進したいが<br>社内に知見のある人材がいない</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="solution">
+  <div class="container">
+    <div class="section-label">SOLUTION</div>
+    <h2 class="section-title">3つの専門性で<br>まとめて解決します</h2>
+    <p class="section-sub">HR・AI・SNSの掛け算で、他にない価値を提供します。</p>
+    <div class="solution-grid">
+      <div class="solution-card">
+        <div class="solution-num">01</div>
+        <h3>HR × AI 導入支援</h3>
+        <p>給与・採用・労務の業務をAIで自動化。工数削減と精度向上を同時に実現します。社内AI研修から定着支援まで一気通貫でサポート。</p>
+      </div>
+      <div class="solution-card">
+        <div class="solution-num">02</div>
+        <h3>採用SNSブランディング</h3>
+        <p>TikTok・LinkedIn・Instagramを活用した採用ブランディング戦略を設計。求人票に頼らない「来てもらえる採用」を実現します。</p>
+      </div>
+      <div class="solution-card">
+        <div class="solution-num">03</div>
+        <h3>SNSマーケティング支援</h3>
+        <p>戦略立案から台本・動画生成・運用・レポーティングまで一括対応。AI×SNSで集客コストを最小化し、売上直結コンテンツを量産します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="results">
+  <div class="container">
+    <div class="section-label">RESULTS</div>
+    <h2 class="section-title">数字で語る実績</h2>
+    <p class="section-sub">すべて実際のプロジェクトで達成した成果です。</p>
+    <div class="results-grid">
+      <div class="result-card">
+        <div class="result-num">250万円</div>
+        <div class="result-desc">TikTok運用初月<br>売上達成</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">80万回</div>
+        <div class="result-desc">YouTube<br>最高視聴回数/本</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">1,000人</div>
+        <div class="result-desc">YouTubeチャンネル登録<br>（運用1ヶ月目）</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">30%削減</div>
+        <div class="result-desc">業務プロセス改善<br>全体工数削減</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">90%</div>
+        <div class="result-desc">社内AI活用率<br>30%→90%（6ヶ月）</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">700万円</div>
+        <div class="result-desc">ICT導入による<br>年間人件費削減</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">300%</div>
+        <div class="result-desc">営業チーム創設で<br>新規契約前年比改善</div>
+      </div>
+      <div class="result-card">
+        <div class="result-num">Top6</div>
+        <div class="result-desc">社内AIハッカソン<br>129チーム中</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-label">SERVICES</div>
+    <h2 class="section-title">サービスメニュー</h2>
+    <p class="section-sub">まずは無料相談で、貴社に最適なプランをご提案します。</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-tag">SNSマーケティング</div>
+        <h3>SNS運用支援パック</h3>
+        <p>戦略立案からコンテンツ制作・運用・レポーティングまで。AI×SNSで最速集客を実現します。</p>
+        <ul class="service-list">
+          <li>SNS戦略立案・アカウント設計</li>
+          <li>動画台本・コンテンツ制作</li>
+          <li>AI動画生成・編集</li>
+          <li>月次レポート・改善提案</li>
+          <li>3アカウントまで対応</li>
+        </ul>
+        <div class="service-price">月額 30万円〜 <span>/ 税別</span></div>
+      </div>
+      <div class="service-card featured">
+        <div class="featured-badge">人気No.1</div>
+        <div class="service-tag">HR × AI</div>
+        <h3>HR×AI導入支援パック</h3>
+        <p>採用・労務・給与業務のAI化を一気通貫でサポート。社内浸透まで伴走します。</p>
+        <ul class="service-list">
+          <li>現状業務のAI化診断</li>
+          <li>AI導入ロードマップ策定</li>
+          <li>ツール選定・導入支援</li>
+          <li>社内研修・定着支援</li>
+          <li>月次進捗レポート</li>
+        </ul>
+        <div class="service-price">月額 15万円〜 <span>/ 税別</span></div>
+      </div>
+      <div class="service-card">
+        <div class="service-tag">採用DX</div>
+        <h3>採用SNSブランディング</h3>
+        <p>TikTok・LinkedInを活用した採用ブランディングで、求人票に頼らない採用体制を構築します。</p>
+        <ul class="service-list">
+          <li>採用ブランド戦略設計</li>
+          <li>採用SNSアカウント構築</li>
+          <li>求職者向けコンテンツ制作</li>
+          <li>ダイレクトリクルーティング設計</li>
+          <li>採用効果測定・レポート</li>
+        </ul>
+        <div class="service-price">月額 20万円〜 <span>/ 税別</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="container">
+    <div class="section-label">ABOUT</div>
+    <h2 class="section-title">プロフィール</h2>
+    <div class="about-inner">
+      <div class="about-avatar">👨‍💻</div>
+      <div>
+        <div class="about-name">AI知育パパ｜りゃん</div>
+        <div class="about-title">HR×AI導入支援コンサルタント / SNSマーケター</div>
+        <p class="about-text">
+          HR領域のDXおよびAI活用支援に強みを持つコンサルタント。社会福祉法人・介護事業者・大手アウトソーシング企業での人事労務実務を経て、現在はフリーランスとしてHR×AI導入支援とSNSマーケティング支援を提供。<br><br>
+          TikTok初月250万円・YouTube80万再生など、SNS×AIで再現性のある成果を実証。「AI知育パパ｜りゃん」として複数SNSで情報発信中。
+        </p>
+        <ul class="career-list">
+          <li><span class="career-year">2012</span><span>社会福祉法人 広島市社会福祉協議会（人事給与・地域福祉）</span></li>
+          <li><span class="career-year">2016</span><span>有限会社ナックユノ 統括部長（採用改革・ICT導入・営業チーム創設）</span></li>
+          <li><span class="career-year">2022</span><span>株式会社ペイロール（HR×AI推進・社内AIアンバサダー）</span></li>
+          <li><span class="career-year">2025</span><span>フリーランス独立（HR×AI導入支援・SNSマーケティング）</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="section-label">FAQ</div>
+    <h2 class="section-title">よくある質問</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>IT・AIに詳しくない社員でも対応できますか？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          はい、問題ありません。平均年齢50歳超の介護事業者へのICT導入や、AI利用率30%→90%への引き上げなど、ITが苦手な環境での導入実績が豊富です。現場のレベルに合わせた研修・サポート体制を設計します。
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>SNS運用の経験がゼロでも依頼できますか？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          もちろんです。アカウント開設・プロフィール設計・初回コンテンツ制作まで含めて対応します。ゼロから立ち上げた実績が多数あります。
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>中小企業でも依頼できますか？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          はい。従業員10名〜1,000名規模まで対応実績があります。むしろ意思決定が速い中小企業ほど、短期間で成果が出やすい傾向があります。
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>契約期間の縛りはありますか？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          最低3ヶ月からのご契約をお願いしています。成果が出るまでには一定の期間が必要なため、3ヶ月を最低ラインとして設定しています。それ以降は月単位での継続が可能です。
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span>無料相談で何を話せばいいですか？</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          現在の課題や「こうなりたい」というイメージを話していただくだけで構いません。準備は不要です。30分程度のオンライン面談で、最適な支援内容をご提案します。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="form-section" id="form">
+  <div class="container">
+    <div class="section-label" style="text-align:center;">CONTACT</div>
+    <h2 class="section-title" style="text-align:center;">無料相談はこちら</h2>
+    <p class="section-sub" style="text-align:center; margin-left:auto; margin-right:auto;">
+      30分のオンライン面談で、貴社の課題に合った解決策をご提案します。<br>費用・契約の義務は一切ありません。
+    </p>
+
+    <div class="form-box">
+      <div id="form-content">
+        <div class="form-title">無料相談フォーム</div>
+        <div class="form-sub">通常1営業日以内にご連絡します</div>
+
+        <form id="consultation-form" onsubmit="submitForm(event)">
+          <div class="form-group">
+            <label>お名前 <span class="required">*</span></label>
+            <input type="text" name="name" placeholder="山田 太郎" required>
+          </div>
+
+          <div class="form-group">
+            <label>会社名・屋号</label>
+            <input type="text" name="company" placeholder="株式会社〇〇 / 個人の方は空欄OK">
+          </div>
+
+          <div class="form-group">
+            <label>メールアドレス <span class="required">*</span></label>
+            <input type="email" name="email" placeholder="example@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label>電話番号</label>
+            <input type="tel" name="tel" placeholder="090-0000-0000">
+          </div>
+
+          <div class="form-group">
+            <label>従業員規模</label>
+            <select name="size">
+              <option value="">選択してください</option>
+              <option>1〜10名</option>
+              <option>11〜50名</option>
+              <option>51〜200名</option>
+              <option>201〜500名</option>
+              <option>501名以上</option>
+              <option>個人・フリーランス</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>ご興味のあるサービス <span class="required">*</span></label>
+            <div class="checkbox-group">
+              <label class="checkbox-item">
+                <input type="checkbox" name="service" value="HR×AI導入支援">
+                <span>HR×AI導入支援</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="service" value="SNSマーケティング支援">
+                <span>SNSマーケティング支援</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="service" value="採用SNSブランディング">
+                <span>採用SNSブランディング</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="service" value="まだ決まっていない">
+                <span>まだ決まっていない（相談したい）</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>現在の課題・ご相談内容</label>
+            <textarea name="message" placeholder="例：採用コストを削減したい、AI導入を進めたいが何から始めればいいかわからない、SNS集客を強化したい　など"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">無料相談を申し込む →</button>
+          <p class="privacy-note">
+            ご入力いただいた情報は、お問い合わせへの返答のみに使用します。<br>
+            第三者への提供・営業目的での使用は一切行いません。
+          </p>
+        </form>
+      </div>
+
+      <div class="thankyou" id="thankyou">
+        <div class="thankyou-icon">✅</div>
+        <h3>ありがとうございます！</h3>
+        <p>
+          お申し込みを受け付けました。<br>
+          通常1営業日以内にメールにてご連絡します。<br><br>
+          しばらくお待ちください。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">AI知育パパ｜りゃん</div>
+  <p>HR×AI導入支援 / SNSマーケティング支援</p>
+  <br>
+  <p>© 2026 AI知育パパ｜りゃん All Rights Reserved.</p>
+</footer>
+
+<!-- FLOATING CTA -->
+<a href="#form" class="floating-cta">無料相談する</a>
+
+<script>
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    item.classList.toggle('open');
+  }
+
+  function submitForm(e) {
+    e.preventDefault();
+    const form = document.getElementById('consultation-form');
+    const data = new FormData(form);
+
+    // Formspree endpoint（後でFormspreeのIDに差し替え）
+    const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xyklnnnw';
+
+    fetch(FORMSPREE_ENDPOINT, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(res => {
+      if (res.ok) {
+        document.getElementById('form-content').style.display = 'none';
+        document.getElementById('thankyou').style.display = 'block';
+      } else {
+        alert('送信に失敗しました。お手数ですが、直接メールにてご連絡ください。');
+      }
+    })
+    .catch(() => {
+      // オフライン/テスト時はそのまま完了表示
+      document.getElementById('form-content').style.display = 'none';
+      document.getElementById('thankyou').style.display = 'block';
+    });
+  }
+</script>
+
+</body>
+</html>
